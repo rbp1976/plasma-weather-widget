@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Id": "org.kde.weather.simple",
+        "Name": "Simple Weather",
+        "Description": "Current temperature and conditions for a configured city",
+        "Icon": "weather-clear",
+        "Version": "1.0",
+        "License": "GPL-2.0-or-later",
+        "Authors": [{"Email": "", "Name": ""}],
+        "Category": "Utilities",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
